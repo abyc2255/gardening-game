@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Verdant Days — a gardening game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/garden.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">🌱 Verdant Days</div>
+    <div class="stat" id="day-label">Day 1 / 28</div>
+    <div class="stat" id="season-label">Spring · Day 1 of 7</div>
+    <div class="stat" id="weather-label">☀ Sunny</div>
+    <div class="stat coins" id="coins-label">20 coins</div>
+    <div class="stat" id="actions-label">12 actions left</div>
+    <div class="stat" id="score-label">Score 0 · 0 harvested</div>
+    <button id="mute-btn" title="Toggle sound">🔊 Sound on</button>
+  </header>
+
+  <main>
+    <section id="garden-wrap">
+      <canvas id="garden" width="860" height="620"></canvas>
+      <div id="toolbar">
+        <button id="tool-seed" class="tool" title="Keys: 1">🌱 Plant seeds</button>
+        <button id="tool-water" class="tool selected" title="Keys: 2">💧 Watering can</button>
+        <button id="tool-hand" class="tool" title="Keys: 3">✋ Harvest / clear</button>
+        <div id="can-meter" title="Water left in the can">
+          <span id="can-label">Watering can: 6/6</span>
+          <div class="meter"><div id="can-fill"></div></div>
+        </div>
+      </div>
+      <div id="tool-hint">Watering can in hand — click a bed to water it.</div>
+      <div id="log"></div>
+    </section>
+
+    <aside id="side">
+      <section class="panel" id="calendar-panel">
+        <h2>Season calendar</h2>
+        <div id="season-reward-label"></div>
+        <div id="calendar-grid"></div>
+        <p class="hint">Harvest the season's star crop for double coins.</p>
+      </section>
+
+      <section class="panel" id="seeds-panel">
+        <h2>Seed inventory</h2>
+        <div id="seeds-list"></div>
+        <p class="hint">Click a seed to plant it. ★ marks this season's star crop.</p>
+      </section>
+
+      <section class="panel" id="basket-panel">
+        <h2>Harvest basket</h2>
+        <div id="basket-list"></div>
+        <div id="basket-row">
+          <span id="basket-value">Basket value: 0 coins</span>
+          <button id="sell-btn">Sell harvest</button>
+        </div>
+        <p class="hint">Plant now for quick coins, or save beds for the season reward.</p>
+      </section>
+
+      <button id="end-day-btn">🌙 End day — let the garden grow</button>
+    </aside>
+  </main>
+</div>
+
+<div id="overlay">
+  <div id="overlay-card">
+    <h2 id="overlay-title">The year is done!</h2>
+    <p id="overlay-text"></p>
+    <button id="restart-btn">Play another year</button>
+  </div>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
