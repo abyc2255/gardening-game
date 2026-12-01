@@ -1,8 +1,8 @@
 # Verdant Days — a gardening game
 
-[![make.fun bounty](https://make.fun/bounty/best-gardening-game-20261201-2200/badge.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![make.fun entry](https://make.fun/bounty/best-gardening-game-20261201-2200/entry/abyc2255/gardening-game/badge.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![make.fun repo](https://make.fun/bounty/best-gardening-game-20261201-2200/repo/abyc2255/gardening-game/badge.svg)](https://github.com/abyc2255/gardening-game)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/abyc2255/gardening-game/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/abyc2255/gardening-game/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 A complete gardening game that plays offline in a desktop browser from its
 own files — no network requests, no build step. Open `game/index.html` or
